@@ -15,7 +15,7 @@
 | **Tools** | Python, Jupyter/Google Colab, scikit-learn, NumPy, pandas, and visualization libraries (as used in the supplied notebook). |
 | **Scope** | Course activity focused on model comparison, regularization, feature scaling, cross-validation, and interpreting classification metrics. |
 
-**View the activity paper:** [Open the PDF](ExerPTF2ModelFineTuning_BillonesJermaine(1).pdf)
+**View the activity paper:** [Open the PDF](https://chatgpt.com/api/library/files/libfile_1c96af5fd3748191a45d49f07acf6269/download)
 
 ## Abstract
 
@@ -29,7 +29,7 @@ Multiclass classification assigns an observation to one of three or more categor
 
 The **professor provided the starter notebook and experiment log workbook** for this assignment. The supplied code is not claimed as independently authored. The learning objective was to follow the guided workflow, understand the concepts, and interpret the analysis.
 
-The notebook loads the Wine dataset from scikit-learn (`sklearn.datasets.load_wine`) rather than from a separate CSV/XLSX dataset file. The attached Excel workbook is an experiment log, not the dataset itself. These materials were attached to the conversation but **are not currently present in this repository folder**. Add the files listed below before publishing the repository if you intend employers to access them. The Wine dataset is bundled with scikit-learn and is retrieved by the notebook code; no separate source data workbook is required for that dataset.
+The notebook loads the Wine dataset from scikit-learn (`sklearn.datasets.load_wine`) rather than from a separate CSV/XLSX dataset file. The attached PDF paper, Excel experiment log, and notebook are available through their supplied attachment links. They are not currently present in this repository folder; copy them into the repository if you want GitHub visitors to access them there. The Wine dataset is bundled with scikit-learn and is retrieved by the notebook code; no separate source data workbook is required for that dataset.
 
 ## 2. Methods
 
@@ -102,9 +102,9 @@ Run the cells in order. If the notebook depends on additional libraries, install
 
 | File | Purpose / status |
 |---|---|
-| [`ExerPTF2ModelFineTuning_BillonesJermaine(1).ipynb`](ExerPTF2ModelFineTuning_BillonesJermaine(1).ipynb) | Professor-provided notebook used for the learning activity — **not currently included in this repository folder**. |
-| [`ExerPTF2ExperimentLog_BillonesJermaine(1).xlsx`](ExerPTF2ExperimentLog_BillonesJermaine(1).xlsx) | Professor-provided experiment log workbook — **not currently included in this repository folder**. This is not the raw Wine dataset. |
-| [`ExerPTF2ModelFineTuning_BillonesJermaine(1).pdf`](ExerPTF2ModelFineTuning_BillonesJermaine(1).pdf) | Activity paper describing the workflow and reported results — **not currently included in this repository folder**. |
+| [`ExerPTF2ModelFineTuning_BillonesJermaine(1).ipynb`](ExerPTF2ModelFineTuning_BillonesJermaine(1).ipynb) | Professor-provided notebook used for the learning activity — available through the supplied PDF attachment link; not stored in this repository folder. |
+| [`ExerPTF2ExperimentLog_BillonesJermaine(1).xlsx`](ExerPTF2ExperimentLog_BillonesJermaine(1).xlsx) | Professor-provided experiment log workbook — available through the supplied PDF attachment link; not stored in this repository folder. This is not the raw Wine dataset. |
+| [Open the PDF](https://chatgpt.com/api/library/files/libfile_1c96af5fd3748191a45d49f07acf6269/download) | Activity paper describing the workflow and reported results — available through the supplied PDF attachment link; not stored in this repository folder. |
 | `README.md` | Activity overview, methods, reported results, attribution, and limitations. |
 
 ## Citation and academic integrity
@@ -114,3 +114,7 @@ When reusing this repository, retain the attribution that the professor supplied
 ## License
 
 No license is specified. The professor-provided course materials may have reuse or redistribution restrictions. Obtain permission from the instructor before redistributing or reusing them outside the intended academic context.
+
+
+
+
