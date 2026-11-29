@@ -42,7 +42,7 @@ The activity uses scikit-learn's Wine recognition dataset, a built-in dataset co
 | Predictors (`X`) | 13 chemical measurements, including Alcohol, Magnesium, Proline, and Color Intensity. |
 | Target (`y`) | Wine class/cultivar label (`target`), with three classes. |
 | Source | scikit-learn built-in Wine dataset, loaded in the notebook; no separate CSV/XLSX dataset file is identified as the model input. |
-| Experiment log | Professor-provided `ExerPTF2ExperimentLog_BillonesJermaine(1).xlsx`, documenting tuning configurations/results; not the raw dataset. |
+| Experiment log | Professor-provided `ExerPTF2ExperimentLog_BillonesJermaine.xlsx`, documenting tuning configurations/results; not the raw dataset. |
 
 ### Preparation and modeling workflow
 
@@ -88,7 +88,7 @@ This is a **course learning activity**, not a fully fledged research study. The 
 
 ## Reproduction
 
-Open [`ExerPTF2ModelFineTuning_BillonesJermaine(1).ipynb`](ExerPTF2ModelFineTuning_BillonesJermaine(1).ipynb) in Jupyter Notebook or Google Colab. The notebook loads the Wine dataset from scikit-learn, so no separate XLSX/CSV data file is needed for the model input. The experiment log workbook is supplemental documentation.
+Open [`ExerPTF2ModelFineTuning_BillonesJermaine.ipynb`](ExerPTF2ModelFineTuning_BillonesJermaine.ipynb) in Jupyter Notebook or Google Colab. The notebook loads the Wine dataset from scikit-learn, so no separate XLSX/CSV data file is needed for the model input. The experiment log workbook is supplemental documentation.
 
 Install the main dependencies with:
 
@@ -102,8 +102,8 @@ Run the cells in order. If the notebook depends on additional libraries, install
 
 | File | Purpose / status |
 |---|---|
-| [`ExerPTF2ModelFineTuning_BillonesJermaine(1).ipynb`](ExerPTF2ModelFineTuning_BillonesJermaine(1).ipynb) | Professor-provided notebook used for the learning activity — included in this repository. |
-| [`ExerPTF2ExperimentLog_BillonesJermaine(1).xlsx`](ExerPTF2ExperimentLog_BillonesJermaine(1).xlsx) | Professor-provided experiment log workbook — included in this repository. This is not the raw Wine dataset. |
+| [`ExerPTF2ModelFineTuning_BillonesJermaine.ipynb`](ExerPTF2ModelFineTuning_BillonesJermaine.ipynb) | Professor-provided notebook used for the learning activity — included in this repository. |
+| [`ExerPTF2ExperimentLog_BillonesJermaine.xlsx`](ExerPTF2ExperimentLog_BillonesJermaine.xlsx) | Professor-provided experiment log workbook — included in this repository. This is not the raw Wine dataset. |
 | [Open the PDF](ExerPTF2ModelFineTuning_BillonesJermaine.pdf) | Activity paper describing the workflow and reported results — included in this repository. |
 | `README.md` | Activity overview, methods, reported results, attribution, and limitations. |
 
@@ -114,6 +114,7 @@ When reusing this repository, retain the attribution that the professor supplied
 ## License
 
 No license is specified. The professor-provided course materials may have reuse or redistribution restrictions. Obtain permission from the instructor before redistributing or reusing them outside the intended academic context.
+
 
 
 
